@@ -24,3 +24,9 @@ We moeten gaan werken met Sveltekit. De bedoeling voor deze week is dat we de tu
 
 Met mijn groepje gaan we een squadpage maken. We hebben vandaag afspraken gemaakt en een teamcanvas ingevuld. We gaan met een projectboard werken om zo de taken te verdelen en makkelijk over bepaalde onderdelen/onderwerpen updates te vermelden en feedback te geven door met issues te werken.
 We hebben afgesproken aanstaande woensdag de eerste schetsen voor de squadpage af te hebben en daarna bepalen we welke schets, of welke delen van de schetsen we gaan gebruiken om mee te werken.
+
+# 03/09 
+
+## Sveltekit
+
+Ik ga vandaag beginnen met de sveltekit tutorial. Ik was er vlak voor de zomer al mee begonnen en toen was ik gestopt toen ik gerickrolled werd
