@@ -36,3 +36,7 @@ Ik ga vandaag beginnen met de sveltekit tutorial. Ik was er vlak voor de zomer a
 Svelte is een tool voor het bouwen van websites en web applicaties. Je kan met svelte makkelijk componenten bouwen die samen een geheel worden.
 
 Een component is een herbruikbaar stukje code waarin html, css en javascript zit. In een svelte project zullen deze 3 talen dus alledrie in een ``` .svelte ``` file zitten. Wanneer je in een bepaalde file bijvoorbeeld een `<p>` element styled dan zal deze styling alleen toegepast zijn binnen deze file.
+
+Om een component in een andere component te zetten kan je dit gebruiken:
+
+``` 
