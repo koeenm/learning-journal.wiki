@@ -44,3 +44,5 @@ Om een component in een andere component te zetten kan je dit gebruiken:
 	import Nested from './{name}.svelte';
 </script>
 ```
+
+Daarna moet je in hetzelfde file nog ` <Nested /> ` schrijven om de import te linken.
