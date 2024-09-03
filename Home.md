@@ -2,6 +2,7 @@ Welcome to the learning-journal wiki!
 
 Ik wil de komende tijd Sveltekit leren te gebruiken en goed op een rijtje hebben hoe het werkt en waar het voor dient.
 Ik wil ook beter javascript onder de knie krijgen.
+Ik wil ook bekender worden met het gebruik van de command line.
 
 # 02/09
 
@@ -58,4 +59,9 @@ Ik ben nu aan het leren op de command line te schrijven.
 <img src="https://github.com/user-attachments/assets/2bdf94fb-3a38-41cd-805b-f259d87e60a2" width=600 > 
 
 Ik ga er wel vanuit dat ik niet telkens opnieuw cd hoef in te typen om naar een bepaalde path te gaan maar het is nog een leerproces
+
+Door deze code op de command line heb ik dit gemaakt in mijn folder:
+
+<img src="https://github.com/user-attachments/assets/a244b221-bcf4-452c-80d4-0c8d5fe448ba" width=600 > 
+
 
