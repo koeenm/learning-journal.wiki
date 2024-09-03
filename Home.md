@@ -1,5 +1,8 @@
 Welcome to the learning-journal wiki!
 
+Ik wil de komende tijd Sveltekit leren te gebruiken en goed op een rijtje hebben hoe het werkt en waar het voor dient.
+Ik wil ook beter javascript onder de knie krijgen.
+
 # 02/09
 
 ## Eerste schooldag opdracht
