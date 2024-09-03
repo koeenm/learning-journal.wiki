@@ -55,7 +55,7 @@ Als je een path file wilt vinden maar er zit een spatie in moet je deze tussen q
 
 Ik ben nu aan het leren op de command line te schrijven.
 
-![image](https://github.com/user-attachments/assets/2bdf94fb-3a38-41cd-805b-f259d87e60a2)
+<img src="https://github.com/user-attachments/assets/2bdf94fb-3a38-41cd-805b-f259d87e60a2" width=600 > 
 
 Ik ga er wel vanuit dat ik niet telkens opnieuw cd hoef in te typen om naar een bepaalde path te gaan maar het is nog een leerproces
 
