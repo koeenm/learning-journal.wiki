@@ -49,3 +49,13 @@ Daarna moet je in hetzelfde file nog ` <Nested /> ` schrijven om de import te li
 
 Deze benaming zoals 'Nested' kan je met hoofdletters schrijven. Zodat je makkelijker onderscheid kan maken tussen deze benamingen en html benamingen.
 
+## Command line
+
+Als je een path file wilt vinden maar er zit een spatie in moet je deze tussen quotation marks " " schrijven. 
+
+Ik ben nu aan het leren op de command line te schrijven.
+
+![image](https://github.com/user-attachments/assets/2bdf94fb-3a38-41cd-805b-f259d87e60a2)
+
+Ik ga er wel vanuit dat ik niet telkens opnieuw cd hoef in te typen om naar een bepaalde path te gaan maar het is nog een leerproces
+
