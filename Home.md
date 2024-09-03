@@ -29,4 +29,10 @@ We hebben afgesproken aanstaande woensdag de eerste schetsen voor de squadpage a
 
 ## Sveltekit
 
-Ik ga vandaag beginnen met de sveltekit tutorial. Ik was er vlak voor de zomer al mee begonnen en toen was ik gestopt toen ik gerickrolled werd
+Ik ga vandaag beginnen met de sveltekit tutorial. Ik was er vlak voor de zomer al mee begonnen en toen was ik gestopt toen ik gerickrolled werd.
+
+### Wat is svelte?
+
+Svelte is een tool voor het bouwen van websites en web applicaties. Je kan met svelte makkelijk componenten bouwen die samen een geheel worden.
+
+Een component is een herbruikbaar stukje code waarin html, css en javascript zit. In een svelte project zullen deze 3 talen dus alledrie in een ``` .svelte ``` file zitten. Wanneer je in een bepaalde file bijvoorbeeld een `<p>` element styled dan zal deze styling alleen toegepast zijn binnen deze file.
