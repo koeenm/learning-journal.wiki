@@ -46,3 +46,6 @@ Om een component in een andere component te zetten kan je dit gebruiken:
 ```
 
 Daarna moet je in hetzelfde file nog ` <Nested /> ` schrijven om de import te linken.
+
+Deze benaming zoals 'Nested' kan je met hoofdletters schrijven. Zodat je makkelijker onderscheid kan maken tussen deze benamingen en html benamingen.
+
