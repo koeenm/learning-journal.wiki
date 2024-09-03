@@ -40,3 +40,7 @@ Een component is een herbruikbaar stukje code waarin html, css en javascript zit
 Om een component in een andere component te zetten kan je dit gebruiken:
 
 ``` 
+<script>
+	import Nested from './{name}.svelte';
+</script>
+```
