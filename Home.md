@@ -64,4 +64,11 @@ Door deze code op de command line heb ik dit gemaakt in mijn folder:
 
 <img src="https://github.com/user-attachments/assets/a244b221-bcf4-452c-80d4-0c8d5fe448ba" width=600 > 
 
+# 04/09
+
+Om de site werkend te laten worden heb je dit met `.env` nodig
+
+<img width=600 src="https://github.com/user-attachments/assets/82b5ca7a-200e-46be-a798-6b249d6c25e0">
+
+
 
