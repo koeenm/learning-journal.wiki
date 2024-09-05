@@ -85,6 +85,47 @@ Om de site werkend te laten worden heb je dit met `.env` nodig
 
 Vandaag wil ik verder gaan met het zelf beter onder de knie krijgen hoe ik een svelte project aanmaak en starten met een projectje die ik ondersteun door middel van svelte.
 
+## Svelte project opzetten
+
 Ik ben begonnen met 2 keer een nieuw project te maken ik had ze alleen in het verkeerde mapje gezet maar het is allemaal goed gekomen. Het principe is heel simpel. Je changed de directory naar de juiste mapje in de command line. Dan is het enige wat je in hoeft te typen daarna `npm create svelte@latest` hierna krijg je een paar opties om uit te kiezen om je project op te starten. Daarna installeer je npm door middel van `npm install` in te typen in de command line en tot slot open je je project `npm run dev -- --open`
+
+## Component aan pagina toevoegen
+
+Ik ging proberen een component toe te voegen aan mijn 'main' pagina. Ik starte snel een nieuw project op via de command line en ben toen op de main pagina gestart met de titel 'ADSB'.
+
+![image](https://github.com/user-attachments/assets/ab2d1627-62e5-4858-8242-dbc79330bfe3)
+
+Dat zag er zo uit na styling:
+
+<img width=600 src="https://github.com/user-attachments/assets/f961bab1-1d02-4ad6-93ae-c035d70f4f6e">
+
+Hierna maakte ik een tweede route aan. Ik noemde deze 'jeans.svelte'. 
+
+Ik heb deze als titel in het bestand 'Jeans' geschreven.
+
+Daarna voeg ik in mijn hoofdpagina de volgende regels toe:
+
+In de script schrijf ik:
+
+``` js
+<script>
+    import Jeans from './jeans.svelte';
+</script>
+```
+
+En dan schrijf ik, op de plek waar ik het component wil hebben:
+
+```
+<Jeans />
+```
+
+En dan krijg ik dit als eindresultaat:
+
+![image](https://github.com/user-attachments/assets/97a53380-464a-4783-8366-2d61246523c4)
+
+De styling is ook anders omdat in svelte de styling per component is. Tenzij ik een global.css gebruik, maar ik ben er nog niet achter hoe dat precies werkt.
+
+
+
 
 
