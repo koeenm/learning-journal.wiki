@@ -64,11 +64,26 @@ Door deze code op de command line heb ik dit gemaakt in mijn folder:
 
 <img src="https://github.com/user-attachments/assets/a244b221-bcf4-452c-80d4-0c8d5fe448ba" width=600 > 
 
+Ook heb ik een schets gemaakt voor de squad page ontwerp:
+
+<img src="https://github.com/user-attachments/assets/36ab96af-2668-462f-a1eb-3b322afa7c9c" width=600 > 
+
+
 # 04/09
+
+Vandaag hebben we met het groepje onze schetsen uitgekozen. Uiteindelijk zijn we voor een soort pakketjesdienst gegaan. De bedoeling is dat er twee pakketjes zijn en wanneer je op een pakketje klikt dan word deze uitgepakt en krijg je de personen uit die klas van het pakketje te zien.
+
+Justus heeft een college gegeven over svelte en sveltekit en heeft een demo gegeven hoe je een project op kan starten. Ik had dit gisteren ook al gedaan door middel van de tutorial. 
+
+We hadden onze squadpage project alvast klaargezet maar mij lukte het niet om de site lokaal te laten draaien, toen liet robin mij zien hoe ik dat on fixen:
 
 Om de site werkend te laten worden heb je dit met `.env` nodig
 
 <img width=600 src="https://github.com/user-attachments/assets/82b5ca7a-200e-46be-a798-6b249d6c25e0">
+
+# 05/09
+
+Vandaag wil ik verder gaan met het zelf beter onder de knie krijgen hoe ik een svelte project aanmaak en starten met een projectje die ik ondersteun door middel van svelte.
 
 
 
