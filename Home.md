@@ -85,5 +85,6 @@ Om de site werkend te laten worden heb je dit met `.env` nodig
 
 Vandaag wil ik verder gaan met het zelf beter onder de knie krijgen hoe ik een svelte project aanmaak en starten met een projectje die ik ondersteun door middel van svelte.
 
+Ik ben begonnen met 2 keer een nieuw project te maken ik had ze alleen in het verkeerde mapje gezet maar het is allemaal goed gekomen. Het principe is heel simpel. Je changed de directory naar de juiste mapje in de command line. Dan is het enige wat je in hoeft te typen daarna `npm create svelte@latest` hierna krijg je een paar opties om uit te kiezen om je project op te starten. Daarna installeer je npm door middel van `npm install` in te typen in de command line en tot slot open je je project `npm run dev -- --open`
 
 
