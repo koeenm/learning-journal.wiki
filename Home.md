@@ -125,6 +125,18 @@ En dan krijg ik dit als eindresultaat:
 
 De styling is ook anders omdat in svelte de styling per component is. Tenzij ik een global.css gebruik, maar ik ben er nog niet achter hoe dat precies werkt.
 
+# 06/09
+
+We gingen vandaag code en design reviews doen voor de eerste jaars hun profile card. Ik heb een aantal issues ingeschoten:
+
+- https://github.com/Nyathene/your-tribe-profile-card/issues/7
+- https://github.com/saschavanvliet/your-tribe-profile-card/issues/4
+- https://github.com/OFRqq/your-tribe-profile-card/issues/5
+- https://github.com/ryryesther/your-tribe-profile-card/issues/5
+- https://github.com/Ravirkt/visitekaartje/issues/3
+
+Wanneer je components meerdere keren wilt gebruiken kan je dat het beste in de `lib` opslaan. Dan kan je heel simpel hiernaartoe navigeren door middel van $lib/.. .
+Wanneer je een component maar op 1 pagina gebruikt dan kan je die ook gewoon naast de pagina zelf opslaan. In de route map komen de verschillende pagina mapjes.
 
 
 
