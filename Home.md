@@ -127,6 +127,8 @@ De styling is ook anders omdat in svelte de styling per component is. Tenzij ik 
 
 # 06/09
 
+## Eerste jaars reviews
+
 We gingen vandaag code en design reviews doen voor de eerste jaars hun profile card. Ik heb een aantal issues ingeschoten:
 
 - https://github.com/Nyathene/your-tribe-profile-card/issues/7
@@ -135,9 +137,15 @@ We gingen vandaag code en design reviews doen voor de eerste jaars hun profile c
 - https://github.com/ryryesther/your-tribe-profile-card/issues/5
 - https://github.com/Ravirkt/visitekaartje/issues/3
 
+## Components bewaren
+
 Wanneer je components meerdere keren wilt gebruiken kan je dat het beste in de `lib` opslaan. Dan kan je heel simpel hiernaartoe navigeren door middel van $lib/.. .
 Wanneer je een component maar op 1 pagina gebruikt dan kan je die ook gewoon naast de pagina zelf opslaan. In de route map komen de verschillende pagina mapjes.
 
+## Squadpage feedback
 
+We gingen ook feedback geven over de squadpage van andere groepjes: 
+
+- https://github.com/Jesse-Kramer/your-tribe-for-life-squad-page/issues/2
 
 
