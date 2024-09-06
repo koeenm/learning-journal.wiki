@@ -147,5 +147,6 @@ Wanneer je een component maar op 1 pagina gebruikt dan kan je die ook gewoon naa
 We gingen ook feedback geven over de squadpage van andere groepjes: 
 
 - https://github.com/Jesse-Kramer/your-tribe-for-life-squad-page/issues/2
+- https://github.com/zoepje/your-tribe-for-life-squad-page/issues/6
 
 
