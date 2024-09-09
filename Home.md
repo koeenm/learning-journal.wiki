@@ -149,4 +149,51 @@ We gingen ook feedback geven over de squadpage van andere groepjes:
 - https://github.com/Jesse-Kramer/your-tribe-for-life-squad-page/issues/2
 - https://github.com/zoepje/your-tribe-for-life-squad-page/issues/6
 
+# 08/09 
+
+Ik ging het visitekaartje proberen te maken in svelte. Het is wel echt weer inkomen om te werken met html enzo maar nu verloop van tijd lukt dat wel.
+
+## Navigeren
+
+Ik heb ook een navigatie gemaakt van de homepagina naar de visitekaartje pagina:
+
+``` html
+<a href="/profilecard">Visitekaartje</a> 
+```
+
+en weer terug:
+
+``` html
+<a href="../">Terug</a>
+```
+
+Dit is heel simpel. Ik heb een mapje aangemaakt in het route mapje. Dat mapje heette profilecard en dat hoef je dan verder alleen nog maar in te typen en je navigeert er heen.
+
+![image](https://github.com/user-attachments/assets/e9190317-910b-4c22-aca6-e68bb4d83a7e)
+
+## Image uit lib
+
+Ik ging ook uittesten hoe je een plaatje dat niet uit de data base komt kan inladen. Dat werkt een beetje anders dan normaal.
+
+Als eerste maakte ik een mapje aan in de `lib`. En in dat mapje zette ik het plaatje.
+
+![image](https://github.com/user-attachments/assets/dac53c25-86be-40c4-b0f9-b59955d85b49)
+
+Daarna schreef ik in het script dat ik `avatar` wil importeren uit dat mapje. Avatar is de naam die ik er aan gaf, maar je kan dit alles noemen wat je wilt.
+
+``` html
+<script>
+    export let data;
+    import avatar from '$lib/pics/avatar.jpg'
+</script>
+```
+
+En nu kan je heel simpel de `avatar` in de img src zetten:
+
+``` html
+<img src="{avatar}" alt="avatar">
+```
+
+ 
+
 
