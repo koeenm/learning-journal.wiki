@@ -216,7 +216,8 @@ Het is nu nog heel basic en niet super mooi ofzo maar ik wil eerst de basis hebb
 
 Vandaag ben ik bezig gegaan met het maken van de overzichtspagina waarop je alle verschillende leerlingen ziet. 
 
-Ik heb een beetje gespiekt in de code van anderen en daarvandaan heb ik geleerd dat je heel makkelijk benaming om kan zetten:
+Ik heb een beetje gespiekt in de code van anderen en daarvandaan heb ik geleerd dat je heel makkelijk benaming om kan zetten: 
+(dit kon ik ook vinden in de [docs](https://docs.directus.io/blog/getting-started-directus-sveltekit.html)
 
 ``` html
 {#each data.persons as person}
