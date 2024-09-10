@@ -194,6 +194,18 @@ En nu kan je heel simpel de `avatar` in de img src zetten:
 <img src="{avatar}" alt="avatar">
 ```
 
+# 09/09
+
+We hadden vandaag een workshop werken met figma
+
+![image](https://github.com/user-attachments/assets/c1625ad6-0088-4b1e-84e7-922809367b05)
+
+Dit is handig om te onthouden
+
+We gingen componenten maken en styles definieren zodat je die later kon hergebruiken. Dat vind ik heel makkelijk werken. Het kost wel eventjes om dat allemaal klaar te zetten maar het is het zeker waard. Ik denk door deze workshop dat het gebruik van figma me heel erg kan helpen met het voor ogen krijgen van een ontwerp. Hierdoor kan je precies maken wat je wilt, en dan heb je een uitstekend voorbeeld voor wanneer je het gaat coderen.
+
+Hierna gingen we met het groepje aan de slag met het creeren van een figma bestand voor de overzichtspagina van onze squadpage.
+
  
 
 
