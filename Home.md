@@ -214,6 +214,8 @@ Vandaag ben ik bezig met de squad page. Ik werk op mijn eigen branch waar ik een
 
 Het is nu nog heel basic en niet super mooi ofzo maar ik wil eerst de basis hebben staan.
 
+## Overzichtspagina {#each}
+
 Vandaag ben ik bezig gegaan met het maken van de overzichtspagina waarop je alle verschillende leerlingen ziet. 
 
 Ik heb een beetje gespiekt in de code van anderen en daarvandaan heb ik geleerd dat je heel makkelijk benaming om kan zetten: 
@@ -241,6 +243,13 @@ En hier zie je al dat ik een forEach loop open. Hierin zet ik alle informatie di
 		{/each}
 	</ul>
 ```
+
+## Specifieke id
+
+Deze link kan ik gebruiken voor specifieke id aangeven
+
+https://docs.directus.io/blog/getting-started-directus-sveltekit.html#create-blog-post-listing-1
+
 
  
 
