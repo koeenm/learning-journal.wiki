@@ -206,6 +206,41 @@ We gingen componenten maken en styles definieren zodat je die later kon hergebru
 
 Hierna gingen we met het groepje aan de slag met het creeren van een figma bestand voor de overzichtspagina van onze squadpage.
 
+# 10/09
+
+Vandaag ben ik bezig met de squad page. Ik werk op mijn eigen branch waar ik een overzichtspagina maak en een pagina wat wat meer gedetailleerd is. Zodat ik sveltekit wat beter onder de knie krijg. Ik heb afgelopen week gewerkt aan een detailpagina. Ik heb een soort van brief gemaakt en hierop persoonlijke informatie gezet:
+
+![image](https://github.com/user-attachments/assets/fd60caca-bf56-485b-b3a9-512ab1d96b88)
+
+Het is nu nog heel basic en niet super mooi ofzo maar ik wil eerst de basis hebben staan.
+
+Vandaag ben ik bezig gegaan met het maken van de overzichtspagina waarop je alle verschillende leerlingen ziet. 
+
+Ik heb een beetje gespiekt in de code van anderen en daarvandaan heb ik geleerd dat je heel makkelijk benaming om kan zetten:
+
+``` html
+{#each data.persons as person}
+
+{/each}
+```
+
+En hier zie je al dat ik een forEach loop open. Hierin zet ik alle informatie die ik wil laten tonen van de mensen uit de squads:
+
+``` html
+	<ul>
+		{#each data.persons as person}
+			<a href="/profilecard">
+				<li>
+					<h2>{person.name}
+					{person.prefix}
+					{person.surname}</h2>
+					<img src="{person.avatar}" alt="{person.name}">
+				</li>
+			</a>
+		{/each}
+	</ul>
+```
+
  
 
 
