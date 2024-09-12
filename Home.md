@@ -250,6 +250,9 @@ Deze link kan ik gebruiken voor specifieke id aangeven
 
 https://docs.directus.io/blog/getting-started-directus-sveltekit.html#create-blog-post-listing-1
 
+# 12/09
+
+Vandaag wil ik dus de specifieke id gaan ondervinden en wil ik een if statement maken waardoor er wanneer iemand geen profielfoto heeft op de squadpage er een vervangende foto voor in de plaats komt.
 
  
 
